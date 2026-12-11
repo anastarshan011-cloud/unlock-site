@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>أنلوك سوفت | فك الباسورد وتخطي الحسابات للموبايل والتابلت</title>
+<meta name="claude:search" content="أنلوك سوفت: موقع خدمات سوفت وير للموبايل والتابلت. فك الباسورد والباترون، تخطي حساب جوجل FRP لأندرويد، تغيير الروم، فك تابلت الثانوية العامة، وتخطي الباسكود وحساب iCloud لآيفون وآيباد. تصميم داكن أحمر وأسود بتأثيرات ثلاثية الأبعاد وحركة سلسة وأزرار تواصل واتساب وتيليجرام وفيسبوك وإنستجرام.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔓</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07070a;--bg2:#101016;--card:#15151c;--line:#26262e;--red:#ff2d3d;--red2:#a80019;--green:#e6e6ee;--text:#f4f4f6;--mute:#9a9aa6;--glow:rgba(255,45,61,.35);color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Cairo",system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px;position:relative;z-index:1}
+.en{font-family:"Space Grotesk",sans-serif}
+
+/* ambient 3D background */
+.scene{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(circle at 50% 120%,#2a0508,var(--bg) 60%)}
+.grid3d{position:absolute;left:-50%;right:-50%;bottom:-10%;height:70%;background:linear-gradient(rgba(255,45,61,.35) 1px,transparent 1px) 0 0/60px 60px,linear-gradient(90deg,rgba(255,45,61,.35) 1px,transparent 1px) 0 0/60px 60px;transform:perspective(500px) rotateX(64deg);transform-origin:bottom;opacity:.22;animation:gridmove 8s linear infinite;mask-image:linear-gradient(transparent,#000 60%)}
+.wm{position:absolute;inset:-60%;pointer-events:none;opacity:.07;transform:rotate(-28deg);animation:wmmove 18s linear infinite;background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='110'><text x='12' y='60' font-family='Space Grotesk,sans-serif' font-size='15' font-weight='700' fill='%23ffffff' letter-spacing='3'>ANAS TARSHAN</text></svg>");background-size:240px 110px}
+.blob{position:absolute;width:44vw;height:44vw;border-radius:50%;opacity:.4;will-change:transform}
+.b1{background:radial-gradient(circle,var(--red),transparent 65%);top:-10vw;right:-10vw}.b2{background:radial-gradient(circle,#5a0010,transparent 65%);bottom:-10vw;left:-12vw}
+@keyframes gridmove{to{background-position:0 60px,60px 0}}
+
+/* progress + nav */
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--red),#ff8a8a,var(--red));transform:scaleX(0);transform-origin:right;z-index:70;box-shadow:0 0 12px var(--red)}
+nav{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:60;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(7,7,10,.8);backdrop-filter:blur(14px);border-color:var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.2rem}
+.brand i{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--red),var(--red2));display:grid;place-items:center;box-shadow:0 0 20px var(--glow);animation:pulse 2.4s infinite}
+.brand small{display:block;font-size:.7rem;color:var(--mute);font-weight:600}
+.links{display:flex;gap:4px;list-style:none;margin:0;padding:4px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.03)}
+.links a{display:block;padding:8px 14px;border-radius:10px;color:var(--mute);font-weight:700;font-size:.92rem;transition:.25s}
+.links a:hover{color:#fff;background:rgba(255,255,255,.05)}
+@media(max-width:820px){.links{display:none}}
+
+/* buttons */
+.btn{position:relative;display:inline-flex;align-items:center;gap:8px;padding:13px 26px;border-radius:14px;font-weight:800;overflow:hidden;transition:transform .25s,box-shadow .3s,background .4s,color .3s;transform-style:preserve-3d;will-change:transform}
+.btn.red{background:linear-gradient(135deg,var(--red),var(--red2));color:#fff;box-shadow:0 10px 30px var(--glow)}
+.btn.red::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-120%);animation:shine 3.4s infinite}
+.btn.line{border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.btn.line:hover{border-color:var(--red)}
+.btn.picked{color:#09090b!important;background:linear-gradient(135deg,#ffffff,#b8b8c4)!important;box-shadow:0 10px 30px rgba(255,255,255,.3)!important}
+.ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.5);transform:scale(0);animation:rip .6s ease-out forwards;pointer-events:none}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:110px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border:1px solid var(--line);border-radius:99px;background:rgba(255,255,255,.04);color:var(--mute);font-size:.9rem;backdrop-filter:blur(6px)}
+.tag b{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:pulse 1.4s infinite}
+h1{font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.2;font-weight:900;margin:20px 0 18px}
+h1 .grad{background:linear-gradient(90deg,#fff,var(--red) 60%,#ff8a8a);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:gradmove 5s linear infinite}
+.hero p{color:var(--mute);font-size:1.12rem;max-width:520px;margin:0 0 30px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:40px;flex-wrap:wrap}
+.stats strong{display:block;font-family:"Space Grotesk",sans-serif;font-size:2rem;font-weight:700}
+.stats span{color:var(--mute);font-size:.9rem}
+@keyframes gradmove{to{background-position:200% center}}
+
+/* 3D cube */
+.stage{height:440px;display:grid;place-items:center;perspective:1100px}
+.cube{width:230px;height:230px;position:relative;transform-style:preserve-3d;cursor:grab;touch-action:none;user-select:none}
+.cube.dragging{cursor:grabbing}
+
+.face{position:absolute;inset:0;border-radius:24px;border:1px solid rgba(255,45,61,.5);background:linear-gradient(160deg,#3a0a10,#16161d 70%);display:grid;place-items:center;align-content:center;box-shadow:inset 0 0 30px rgba(255,45,61,.18);backface-visibility:hidden}
+.face .fx{text-align:center;padding:12px;display:grid;justify-items:center;gap:4px}
+.face .fx b{font-size:1.02rem;font-weight:900;color:#fff}
+.face .fx small{color:#d6d6de;font-size:.74rem;line-height:1.45}
+.face .em{font-size:2rem;line-height:1}
+.hint{position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);font-size:.8rem;color:var(--mute);white-space:nowrap;animation:blink 2.4s infinite}
+.face svg{width:64px;height:64px}
+.f1{transform:translateZ(115px)}.f2{transform:rotateY(90deg) translateZ(115px)}.f3{transform:rotateY(180deg) translateZ(115px)}.f4{transform:rotateY(-90deg) translateZ(115px)}.f5{transform:rotateX(90deg) translateZ(115px)}.f6{transform:rotateX(-90deg) translateZ(115px)}
+.orbit{position:absolute;width:340px;height:340px;border-radius:50%;border:1px dashed rgba(255,45,61,.4);transform:rotateX(70deg);animation:spin 10s linear infinite}
+.orbit::after{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 16px var(--red)}
+.float-chip{position:absolute;padding:9px 16px;border-radius:14px;background:rgba(21,21,28,.88);border:1px solid var(--line);font-weight:700;font-size:.85rem;box-shadow:0 14px 30px rgba(0,0,0,.4);animation:float 4s ease-in-out infinite}
+.float-chip b{color:var(--green)}
+.fc1{top:12%;right:0}.fc2{bottom:14%;left:0;animation-delay:1.2s}.fc3{top:55%;right:-6%;animation-delay:2.2s}
+
+/* sections */
+section{padding:110px 0;position:relative}
+.head{text-align:center;max-width:680px;margin:0 auto 56px}
+.kicker{color:var(--red);font-weight:800;font-size:.95rem}
+.head h2{font-size:clamp(1.9rem,4.4vw,2.8rem);font-weight:900;margin:8px 0 12px;line-height:1.3}
+.head p{color:var(--mute);margin:0}
+
+/* 3D tilt cards */
+.card{position:relative;background:linear-gradient(170deg,var(--card),var(--bg2));border:1px solid var(--line);border-radius:24px;padding:30px;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .4s;will-change:transform}
+.card .shine{position:absolute;inset:0;border-radius:24px;background:radial-gradient(360px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.12),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:rgba(255,45,61,.55);box-shadow:0 30px 60px rgba(255,45,61,.18)}
+.card:hover .shine{opacity:1}
+.card .ico{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;margin-bottom:18px;background:rgba(255,45,61,.12);border:1px solid rgba(255,45,61,.4);transform:translateZ(40px)}
+.card .ico svg{width:32px;height:32px;overflow:visible}
+.card h3{margin:0 0 8px;font-size:1.3rem;font-weight:800;transform:translateZ(25px)}
+.card p{margin:0;color:var(--mute);transform:translateZ(15px)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:16px}
+.chips span{font-size:.78rem;padding:4px 11px;border-radius:99px;border:1px solid var(--line);color:var(--mute);background:rgba(255,255,255,.02)}
+
+/* services grouped */
+.group{margin-bottom:60px}
+.group-h{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.group-h i{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-style:normal}
+.group-h h3{margin:0;font-size:1.6rem;font-weight:900}
+.group-h span{color:var(--mute);font-size:.92rem}
+.g-and i{background:rgba(230,230,238,.14);border:1px solid rgba(230,230,238,.45)}
+.g-ios i{background:rgba(255,255,255,.07);border:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;perspective:1200px}
+.note{margin-top:18px;padding:14px 18px;border-radius:14px;border:1px dashed var(--line);color:var(--mute);font-size:.9rem}
+
+/* icon anims */
+.a-spin{transform-origin:center;transform-box:fill-box;animation:spin 5s linear infinite}
+.a-shackle{transform-origin:right bottom;transform-box:fill-box;animation:shk 3s infinite}
+.a-draw{stroke-dasharray:40;stroke-dashoffset:40;animation:draw 2.6s infinite}
+.a-blink{animation:blink 1.5s infinite}
+.a-bob{animation:float 2.4s ease-in-out infinite}
+
+/* devices */
+.devs{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:18px;perspective:1000px}
+.dev{position:relative;padding:28px 12px;border-radius:22px;text-align:center;background:linear-gradient(170deg,var(--card),var(--bg2));border:1px solid var(--line);transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .4s,border-color .3s}
+.dev:hover{border-color:var(--c,var(--red));box-shadow:0 20px 40px -10px var(--c,var(--red))}
+.dev .orb{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;background:linear-gradient(140deg,var(--c),#000);box-shadow:0 12px 26px rgba(0,0,0,.5),inset 0 0 0 2px rgba(255,255,255,.12);transform:translateZ(30px)}
+.dev h4{margin:0;font-weight:800;transform:translateZ(20px)}
+.dev small{color:var(--mute);font-size:.8rem}
+.special{margin-top:36px;display:flex;gap:18px;align-items:center;padding:26px;border-radius:24px;border:1px solid rgba(255,45,61,.45);background:linear-gradient(120deg,rgba(255,45,61,.12),transparent);flex-wrap:wrap}
+.special svg{width:44px;height:44px;color:var(--red);flex:none}
+.special h4{margin:0 0 4px;font-size:1.15rem}.special p{margin:0;color:var(--mute)}
+
+/* timeline */
+.steps{position:relative;max-width:820px;margin:0 auto}
+.steps::before{content:"";position:absolute;top:0;bottom:0;right:28px;width:2px;background:linear-gradient(var(--red),transparent)}
+.step{position:relative;padding:0 80px 40px 0;margin-bottom:6px}
+.step .n{position:absolute;right:0;top:0;width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-weight:900;font-family:"Space Grotesk",sans-serif;font-size:1.3rem;background:var(--bg2);border:2px solid var(--red);box-shadow:0 0 24px var(--glow)}
+.step h3{margin:6px 0 4px;font-size:1.2rem}.step p{margin:0;color:var(--mute)}
+
+/* contact */
+.contact{background:radial-gradient(700px 360px at 50% 0%,rgba(255,45,61,.2),transparent 70%)}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;perspective:1000px}
+.lk{display:flex;align-items:center;gap:14px;padding:20px 22px;border-radius:20px;background:linear-gradient(170deg,var(--card),var(--bg2));border:1px solid var(--line);font-weight:800;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .4s,background .4s,color .3s}
+.lk svg{width:34px;height:34px;flex:none}
+.lk small{display:block;color:var(--mute);font-weight:400;font-size:.82rem}
+.lk:hover{border-color:var(--red);box-shadow:0 20px 40px rgba(255,45,61,.25)}
+.lk.picked{background:linear-gradient(135deg,#ffffff,#b8b8c4);border-color:#fff;color:#09090b}
+.lk.picked small{color:#3a3a44}
+.lk.picked::after{content:"✓ تم الاختيار";margin-right:auto;font-size:.8rem;background:rgba(9,9,11,.12);padding:3px 10px;border-radius:99px}
+
+footer{padding:34px 0 calc(34px + 70px);border-top:1px solid var(--line);color:var(--mute);text-align:center;font-size:.9rem}
+.fab{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:20px;z-index:65;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--red),var(--red2));box-shadow:0 12px 30px rgba(255,45,61,.45);animation:fabp 2s infinite;transition:background .4s}
+.fab svg{width:30px;height:30px}
+.fab.picked{background:linear-gradient(135deg,#ffffff,#b8b8c4)}
+
+/* reveal 3D */
+.rv{opacity:0;transform:perspective(900px) translateY(50px) rotateX(14deg);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.marquee{overflow:hidden;border-block:1px solid var(--line);background:rgba(255,255,255,.02);padding:20px 0}
+.track{display:flex;gap:54px;width:max-content;animation:marq 30s linear infinite;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.3rem;color:#4b4b56;direction:ltr}
+.track span:hover{color:var(--red);text-shadow:0 0 14px var(--red)}
+.marquee:hover .track{animation-play-state:paused}
+
+.emo{position:absolute;font-size:2.1rem;animation:float 4.5s ease-in-out infinite;filter:drop-shadow(0 10px 16px rgba(255,45,61,.45));z-index:2}
+.mini3d{perspective:800px;display:grid;place-items:center;margin:0 auto 56px}
+.mph{width:130px;height:236px;border-radius:26px;border:3px solid #34343c;background:linear-gradient(160deg,#1d1d24,#0a0a0d);padding:22px 14px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;transform-style:preserve-3d;animation:mspin 6s ease-in-out infinite;box-shadow:0 24px 50px rgba(255,45,61,.28),inset 0 0 26px rgba(255,45,61,.08)}
+.mph .mico{font-size:2.4rem;animation:float 2.6s ease-in-out infinite}
+.mph .mtxt{font-size:.72rem;color:var(--mute);font-weight:700}
+.mbar{width:100%;height:6px;border-radius:6px;background:#22222a;overflow:hidden}
+.mbar i{display:block;height:100%;background:linear-gradient(90deg,var(--red),#ff8a8a);animation:mload 3s ease-in-out infinite}
+@keyframes mspin{0%,100%{transform:rotateY(-20deg) rotateX(6deg)}50%{transform:rotateY(20deg) rotateX(-6deg)}}
+@keyframes mload{0%{width:0}80%,100%{width:100%}}
+.ph3{position:absolute;width:76px;height:138px;border-radius:18px;border:2px solid #3a3a44;background:linear-gradient(160deg,#1d1d24,#0a0a0d);box-shadow:0 14px 30px rgba(255,45,61,.3);pointer-events:none;z-index:0;animation:phv 9s ease-in-out infinite;transform-style:preserve-3d}
+.ph3.b{animation-name:phv2;animation-duration:7s}.ph3.c{animation-name:phv3;animation-duration:10s}
+@keyframes wmmove{from{transform:rotate(-28deg) translate(0,0)}to{transform:rotate(-28deg) translate(240px,110px)}}
+@keyframes phv2{0%,100%{opacity:0;transform:translateX(-50px) scale(.6)}25%,60%{opacity:1;transform:translateX(0) scale(1)}85%{opacity:0;transform:translateX(50px) scale(.6)}}
+@keyframes phv3{0%,100%{opacity:0;transform:rotateX(90deg) scale(.5)}30%,65%{opacity:1;transform:rotateX(0) scale(1)}90%{opacity:0;transform:rotateX(-90deg) scale(.5)}}
+.ph3 i{position:absolute;inset:8px;border-radius:11px;background:linear-gradient(135deg,rgba(255,45,61,.45),rgba(255,45,61,.04))}
+@keyframes phv{0%{opacity:0;transform:rotateY(0) translateY(40px) scale(.7)}50%{opacity:.95;transform:rotateY(180deg) translateY(0) scale(1)}100%{opacity:0;transform:rotateY(360deg) translateY(-30px) scale(.7)}}
+@keyframes spin3d{from{transform:rotateX(-18deg) rotateY(0)}to{transform:rotateX(-18deg) rotateY(360deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes pulse{50%{box-shadow:0 0 0 9px rgba(255,45,61,0)}}
+@keyframes shine{to{transform:translateX(120%)}}
+@keyframes shk{0%,40%{transform:rotate(0)}55%,85%{transform:rotate(-28deg)}100%{transform:rotate(0)}}
+@keyframes draw{0%{stroke-dashoffset:40}50%,80%{stroke-dashoffset:0}100%{stroke-dashoffset:-40}}
+@keyframes blink{50%{opacity:.25}}
+@keyframes fabp{0%{box-shadow:0 0 0 0 rgba(255,45,61,.6)}70%,100%{box-shadow:0 0 0 22px rgba(255,45,61,0)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes rip{to{transform:scale(4);opacity:0}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.ctas{justify-content:center}.stats{justify-content:center}.stage{height:380px}.cube{width:200px;height:200px}.face{border-radius:18px}.f1{transform:translateZ(100px)}.f2{transform:rotateY(90deg) translateZ(100px)}.f3{transform:rotateY(180deg) translateZ(100px)}.f4{transform:rotateY(-90deg) translateZ(100px)}.f5{transform:rotateX(90deg) translateZ(100px)}.f6{transform:rotateX(-90deg) translateZ(100px)}.fc3{display:none}}
+@media(max-width:600px){.step{padding-right:72px}.steps::before{right:26px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="scene"><div class="grid3d"></div><div class="wm"></div><div class="blob b1" id="blob1"></div><div class="blob b2" id="blob2"></div></div>
+<div class="prog" id="prog"></div>
+
+<nav id="nav"><div class="wrap">
+  <a href="#top" class="brand"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg></i><div>أنلوك سوفت<small class="en">UNLOCK SOFT</small></div></a>
+  <ul class="links">
+    <li><a href="#services">الخدمات</a></li>
+    <li><a href="#devices">الأجهزة</a></li>
+    <li><a href="#steps">إزاي بنشتغل</a></li>
+    <li><a href="#contact">تواصل</a></li>
+  </ul>
+  <a class="btn red magnet" href="#contact"><span>اطلب خدمة</span></a>
+</div></nav>
+
+<header class="hero" id="top"><div class="ph3 c" style="top:14%;left:1%;animation-delay:1s"><i></i></div><div class="ph3 b" style="bottom:8%;right:2%;animation-delay:3s"><i></i></div><div class="wrap">
+  <div class="rv">
+    <span class="tag"><b></b> متاحين دلوقتي للرد على طلبك</span>
+    <h1>نسيت الباسورد؟<br><span class="grad">أنلوك سوفت</span> يفتحه لك</h1>
+    <p>فك الباسورد وتخطي حسابات جوجل وiCloud وتغيير الروم وفك تابلت الثانوية العامة، لأندرويد وآيفون وآيباد، بسرعة وبأمان. كل الشغل أونلاين وإنت في بيتك.</p>
+    <div class="ctas">
+      <a class="btn red magnet" href="#contact"><span>كلمنا دلوقتي</span></a>
+      <a class="btn line magnet" href="#services"><span>شوف الخدمات</span></a>
+    </div>
+    <div class="stats">
+      <div><strong class="en" data-n="5000">0</strong><span>جهاز اتفتح</span></div>
+      <div><strong class="en" data-n="40">0</strong><span>ماركة مدعومة</span></div>
+      <div><strong class="en" data-n="15">0</strong><span>دقيقة متوسط التنفيذ</span></div>
+    </div>
+  </div>
+  <div class="stage rv">
+    <div class="orbit"></div><span class="emo" style="top:4%;left:4%">📱</span><span class="emo" style="bottom:10%;right:6%;animation-delay:1s">🔓</span><span class="emo" style="top:48%;left:-6%;animation-delay:2s">🔑</span><span class="emo" style="top:6%;right:-2%;animation-delay:.5s">⚡</span>
+    <div class="cube" id="cube">
+      <div class="face f1"><div class="fx"><span class="em">🔐</span><b>فك الباسورد</b><small>الباسورد والباترون والبصمة من غير فقد بيانات</small></div></div>
+      <div class="face f2"><div class="fx"><span class="em">🔄</span><b>تغيير الروم</b><small>حل كل المشاكل في جميع الأوضاع</small></div></div>
+      <div class="face f3"><div class="fx"><span class="em">🔑</span><b>تخطي حساب جوجل</b><small>FRP لسامسونج وشاومي وهواوي وأوبو وريلمي</small></div></div>
+      <div class="face f4"><div class="fx"><span class="em">🍎</span><b>تخطي iCloud</b><small>فورمات الآيفون والآيباد وتخطي الباسكود بالشبكة</small></div></div>
+      <div class="face f5"><div class="fx"><span class="em">📚</span><b>تابلت الثانوية</b><small>فك التابلت بكل إصداراته</small></div></div>
+      <div class="face f6"><div class="fx"><span class="em">🛠️</span><b>إصلاح السوفت وير</b><small>التهنيج والأعطال وأي مشكلة في الجهاز</small></div></div>
+    </div>
+    <div class="hint">👆 اسحب المكعب</div>
+    <div class="float-chip fc1"><b>●</b> Android FRP</div>
+    <div class="float-chip fc2"><b>●</b> iCloud</div>
+    <div class="float-chip fc3"><b>●</b> Flash ROM</div>
+  </div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
+
+<section id="services"><div class="ph3 c" style="top:40%;left:1%;animation-delay:5s"><i></i></div><div class="ph3 b" style="top:20%;right:1%;animation-delay:2.5s"><i></i></div><div class="ph3" style="top:6%;left:2%"><i></i></div><div class="ph3" style="top:70%;right:3%;animation-delay:3s"><i></i></div><div class="wrap">
+  <div class="head rv"><div class="kicker">الخدمات</div><h2>كل مشكلة ليها حل</h2><p>الخدمات مقسمة حسب نظام جهازك: أندرويد أو آيفون وآيباد.</p></div>
+
+  <div class="group rv">
+    <div class="group-h g-and"><i><svg width="28" height="28" viewBox="0 0 24 24" fill="#e6e6ee"><path d="M17 2l1.5 2.6M7 2L5.5 4.6M4 11v7a1 1 0 0 0 1 1h1v3a1.5 1.5 0 0 0 3 0v-3h4v3a1.5 1.5 0 0 0 3 0v-3h1a1 1 0 0 0 1-1v-7z"/></svg></i><div><h3>أندرويد</h3><span>سامسونج، شاومي، أوبو، ريلمي، هواوي، وغيرهم</span></div></div>
+    <div class="grid3">
+      <article class="card"><div class="shine"></div><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#e6e6ee" stroke-width="2.4" stroke-linecap="round"><path class="a-spin" d="M26 16a10 10 0 0 1-17.5 6.6M6 16a10 10 0 0 1 17.5-6.6"/><path d="M24 4v6h-6M8 28v-6h6"/></svg></div><h3>تغيير الروم وحل كل المشاكل</h3><p>حل المشاكل في جميع الأوضاع (Recovery وDownload وEDL) وإرجاع الجهاز يشتغل.</p></article>
+      <article class="card"><div class="shine"></div><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#e6e6ee" stroke-width="2.4" stroke-linecap="round"><rect x="7" y="14" width="18" height="14" rx="3" fill="rgba(230,230,238,.15)"/><path class="a-shackle" d="M11 14v-3a5 5 0 0 1 10 0v3"/></svg></div><h3>فك الباسورد بدون فقدان البيانات</h3><p>الباسورد والباترون والبصمة، ونحاول نحافظ على بياناتك حسب الموديل.</p></article>
+      <article class="card"><div class="shine"></div><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#e6e6ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l11 4v8c0 7-5 11-11 14C10 26 5 22 5 15V7z" fill="rgba(230,230,238,.12)"/><path class="a-draw" d="M11 16l4 4 7-8"/></svg></div><h3>حذف حساب جوجل (FRP)</h3><p>لسامسونج وشاومي وإنفينكس وهواوي وريلمي وأوبو وتكنو وغيرهم.</p><div class="chips"><span>Samsung</span><span>Xiaomi</span><span>Infinix</span><span>Huawei</span><span>Realme</span><span>Oppo</span></div></article>
+      <article class="card"><div class="shine"></div><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#e6e6ee" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="7" width="26" height="18" rx="3"/><path d="M3 12h26M10 18h4" class="a-blink"/></svg></div><h3>فك تابلت الثانوية العامة</h3><p>بكل إصداراته، وحل جميع المشاكل الخاصة بيه.</p></article>
+    </div>
+    <div class="note">ملحوظة: الحلول دي لأندرويد، لأن نظامه بيسمح بتغيير الروم، على عكس آيفون.</div>
+  </div>
+
+  <div class="group rv">
+    <div class="group-h g-ios"><i><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M16.5 7.3c-.8 0-2 .8-2.6.8-.7 0-1.7-.8-2.8-.8-1.5 0-3.5 1.3-3.5 4 0 2.6 1.6 5.4 2.8 6.7.8.9 1.6 1.6 2.4 1.6.8 0 1.1-.5 2.1-.5s1.3.5 2.1.5c.9 0 1.6-.8 2.3-1.7.7-1 1-1.9 1-2 0 0-1.9-.7-1.9-2.8 0-1.8 1.4-2.6 1.5-2.7-.8-1.2-2.1-1.3-2.5-1.3zM14.8 5.8c.5-.6.9-1.5.8-2.3-.8 0-1.8.5-2.3 1.1-.5.6-.9 1.5-.8 2.3.8.1 1.8-.5 2.3-1.1z"/></svg></i><div><h3>آيفون وآيباد</h3><span>iOS — بدون تغيير روم</span></div></div>
+    <div class="grid3">
+      <article class="card"><div class="shine"></div><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#ff2d3d" stroke-width="2.4" stroke-linecap="round"><circle cx="16" cy="16" r="11"/><path d="M11 15h10M11 20h6"/></svg></div><h3>تخطي الباسكود عن طريق الشبكة</h3><p>لو الجهاز مقفول بباسكود ومش فاكره، بنفتحه بالطريقة المناسبة لموديلك.</p></article>
+      <article class="card"><div class="shine"></div><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#ff2d3d" stroke-width="2.4" stroke-linecap="round"><path class="a-bob" d="M8 24a6 6 0 0 1-.5-12 8 8 0 0 1 15.2-1.5A5.5 5.5 0 0 1 24 24z" fill="rgba(255,45,61,.12)"/></svg></div><h3>تخطي حساب iCloud</h3><p>حساب Apple مقفول بعد الفورمات؟ بنساعدك ترجع تستخدم جهازك.</p></article>
+      <article class="card"><div class="shine"></div><div class="ico"><svg viewBox="0 0 32 32" fill="none" stroke="#ff2d3d" stroke-width="2.4" stroke-linecap="round"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M14 25h4" class="a-blink"/></svg></div><h3>إصلاح أعطال السوفت وير</h3><p>جهاز بيهنج أو مش بيشتغل بشكل سليم؟ بنظبط السوفت وير.</p></article>
+    </div>
+    <div class="note">آبل مش بتقبل تغيير الروم، فالخدمات محصورة في الباسكود وiCloud وأعطال السوفت وير.</div>
+  </div>
+</div></section>
+
+<section id="devices" style="background:rgba(255,255,255,.015)"><div class="ph3 c" style="top:55%;right:2%;animation-delay:6s"><i></i></div><div class="ph3 b" style="top:4%;left:8%;animation-delay:1s"><i></i></div><div class="ph3" style="top:12%;right:4%;animation-delay:1.5s"><i></i></div><div class="ph3" style="bottom:10%;left:3%;animation-delay:4.5s"><i></i></div><div class="wrap">
+  <div class="head rv"><div class="kicker">الأجهزة 📱</div><h2>الماركات اللي بنشتغل عليها</h2><p>ولو جهازك مش في القايمة، ابعتلنا الموديل وهنقولك.</p></div>
+  <div class="devs">
+    <div class="dev rv" style="--c:#5b5b66"><div class="orb" style="--c:#5b5b66">S</div><h4>Samsung</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#ff8a00"><div class="orb" style="--c:#ff8a00">O</div><h4>Oppo</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#ffbe0b"><div class="orb" style="--c:#ffbe0b">R</div><h4>Realme</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#ff4d4d"><div class="orb" style="--c:#ff4d4d">Rd</div><h4>Redmi / Xiaomi</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#c62828"><div class="orb" style="--c:#c62828">1+</div><h4>OnePlus</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#ff2d3d"><div class="orb" style="--c:#ff2d3d">H</div><h4>Huawei</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#5b6ee1"><div class="orb" style="--c:#5b6ee1">V</div><h4>Vivo</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#00a4a6"><div class="orb" style="--c:#00a4a6">Hn</div><h4>Honor</h4><small>كل الفئات</small></div>
+    <div class="dev rv" style="--c:#8a8a95"><div class="orb" style="--c:#8a8a95">🍎</div><h4>Apple</h4><small>آيفون وآيباد</small></div>
+  </div>
+  <div class="special rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/></svg><div><h4>تابلت الثانوية العامة</h4><p>فك قفل التابلت بكل إصداراته وحل جميع مشاكله.</p></div></div>
+</div></section>
+
+<section id="steps"><div class="ph3 b" style="top:50%;right:4%;animation-delay:3.5s"><i></i></div><div class="ph3" style="top:10%;left:4%;animation-delay:2s"><i></i></div><div class="wrap">
+  <div class="head rv"><div class="kicker">إزاي بنشتغل</div><h2>3 خطوات وجهازك يرجعلك</h2></div>
+  <div class="mini3d"><div class="mph"><span class="mico">📲</span><span class="mtxt">جاري فك القفل...</span><div class="mbar"><i></i></div></div></div>
+<div class="steps">
+    <div class="step rv"><div class="n">01</div><h3>ابعتلنا موديل الجهاز</h3><p>اكتب الماركة والموديل والمشكلة على واتساب، ونرد عليك بالسعر والمدة. كل الشغل أونلاين، ومش محتاج تيجي لحد.</p></div>
+    <div class="step rv"><div class="n">02</div><h3>إثبات الملكية</h3><p>بنطلب فاتورة أو صورة علبة الجهاز عشان نتأكد إنه بتاعك.</p></div>
+    <div class="step rv"><div class="n">03</div><h3>التنفيذ أونلاين</h3><p>بننفذ الخدمة عن بُعد وإنت في مكانك، والجهاز بيرجع يشتغل عندك، وفي ضمان بعد الشغل.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="ph3 c" style="top:40%;left:8%;animation-delay:6.5s"><i></i></div><div class="ph3" style="top:8%;left:5%;animation-delay:4s"><i></i></div><div class="ph3" style="bottom:6%;right:6%;animation-delay:2s"><i></i></div><div class="wrap">
+  <div class="head rv"><div class="kicker">تواصل</div><h2>اطلب خدمتك دلوقتي</h2><p>الشغل أونلاين بالكامل، اختار الطريقة اللي تناسبك وهنرد عليك في أسرع وقت.</p></div>
+  <div class="lgrid">
+    <a class="lk rv" data-link="whatsapp" href="#"><svg viewBox="0 0 24 24" fill="#25d366"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg><div>واتساب<small class="en">01044255747</small></div></a>
+    <a class="lk rv" data-link="telegram" href="#"><svg viewBox="0 0 24 24" fill="#2aabee"><path d="M21.5 3.5L2.8 10.7c-1.3.5-1.3 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.3 4.8 3.5c.9.5 1.5.2 1.7-.8L22.8 5c.3-1.2-.4-1.7-1.3-1.5zM9 13.5l9.5-6c.4-.3.8-.1.5.2l-7.7 7-.3 3.2z"/></svg><div>تيليجرام<small class="en">@anastarshan</small></div></a>
+    <a class="lk rv" data-link="facebook" href="#"><svg viewBox="0 0 24 24" fill="#1877f2"><path d="M13.5 22v-8.5h2.8l.5-3.5h-3.3V7.8c0-1 .3-1.7 1.7-1.7H17V3a20 20 0 0 0-2.5-.1C12 2.9 10 4.4 10 7.3V10H7.2v3.5H10V22z"/></svg><div>فيسبوك<small>صفحتنا</small></div></a>
+    <a class="lk rv" data-link="instagram" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#e1306c"/></svg><div>إنستجرام<small>شغلنا وصورنا</small></div></a>
+    <a class="lk rv" data-link="phone" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="#ff2d3d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><div>اتصال مباشر<small class="en">01044255747</small></div></a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">© <span id="yr"></span> أنلوك سوفت — كل الحقوق محفوظة</div></footer>
+
+<a class="fab" id="fab" data-link="whatsapp" href="#" aria-label="واتساب"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 13.9c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+
+<script>
+var LINKS={whatsapp:"https://wa.me/201044255747",telegram:"https://t.me/anastarshan",facebook:"https://www.facebook.com/anas.ashour.3551",instagram:"https://www.instagram.com/anasashourtarshan?cnvx=MWtxOTZ2bWEzeDhtdQ==",phone:"tel:+201044255747"};
+document.querySelectorAll("[data-link]").forEach(function(a){
+  var u=LINKS[a.dataset.link];if(u){a.href=u;if(u.indexOf("http")===0){a.target="_blank";a.rel="noopener"}}
+  a.addEventListener("click",function(){document.querySelectorAll(".lk,.fab").forEach(function(x){x.classList.remove("picked")});a.classList.add("picked")});
+});
+document.getElementById("yr").textContent=new Date().getFullYear();
+
+/* marquee */
+var brands=["Samsung","iPhone","iPad","Xiaomi","Oppo","Realme","Huawei","Vivo","Honor","Infinix","Tecno","OnePlus","Redmi","Lenovo","Motorola"];
+document.getElementById("track").innerHTML=brands.concat(brands).map(function(b){return"<span>"+b+"</span>"}).join("");
+
+/* scroll: progress, nav, reveal, parallax */
+var prog=document.getElementById("prog"),nav=document.getElementById("nav"),b1=document.getElementById("blob1"),b2=document.getElementById("blob2");
+function onScroll(){
+  var h=document.documentElement.scrollHeight-innerHeight,p=h>0?scrollY/h:0;
+  prog.style.transform="scaleX("+p+")";
+  nav.classList.toggle("solid",scrollY>40);
+  b1.style.transform="translate("+(-scrollY*.08)+"px,"+(scrollY*.25)+"px)";
+  b2.style.transform="translate("+(scrollY*.06)+"px,"+(-scrollY*.15)+"px)";
+}
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(el){io.observe(el)});
+
+/* counters */
+var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,n=+el.dataset.n,s=0,st=Math.ceil(n/60);var t=setInterval(function(){s+=st;if(s>=n){s=n;clearInterval(t)}el.textContent=s.toLocaleString("en")+(n>=1000?"+":"")},24);co.unobserve(el)})});
+document.querySelectorAll("[data-n]").forEach(function(el){co.observe(el)});
+
+/* 3D tilt + glare */
+document.querySelectorAll(".card,.dev,.lk").forEach(function(c){
+  var max=c.classList.contains("card")?10:12;
+  c.addEventListener("mousemove",function(e){var r=c.getBoundingClientRect();var x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.transform="rotateY("+((x-.5)*max*2)+"deg) rotateX("+((.5-y)*max*2)+"deg) translateZ(12px)";c.style.setProperty("--mx",(x*100)+"%");c.style.setProperty("--my",(y*100)+"%")});
+  c.addEventListener("mouseleave",function(){c.style.transform=""});
+});
+
+/* magnetic + ripple buttons */
+document.querySelectorAll(".btn").forEach(function(b){
+  b.addEventListener("mousemove",function(e){var r=b.getBoundingClientRect();b.style.transform="translate("+((e.clientX-r.left-r.width/2)*.2)+"px,"+((e.clientY-r.top-r.height/2)*.25)+"px)"});
+  b.addEventListener("mouseleave",function(){b.style.transform=""});
+  b.addEventListener("click",function(e){var r=b.getBoundingClientRect(),s=document.createElement("span"),d=Math.max(r.width,r.height);s.className="ripple";s.style.width=s.style.height=d+"px";s.style.left=(e.clientX-r.left-d/2)+"px";s.style.top=(e.clientY-r.top-d/2)+"px";b.appendChild(s);setTimeout(function(){s.remove()},650)});
+});
+
+/* drag-to-rotate cube with momentum */
+(function(){
+  var stage=document.querySelector(".stage"),cube=document.getElementById("cube");
+  if(!stage||!cube)return;
+  var rx=-18,ry=0,vx=0,vy=0,drag=false,lx=0,ly=0,lastT=0,idle=true;
+  function draw(){cube.style.transform="rotateX("+rx+"deg) rotateY("+ry+"deg)"}
+  function loop(){
+    if(!drag){
+      if(idle) ry+=0.25;
+      ry+=vy; rx+=vx; vx*=0.94; vy*=0.94;
+      rx=Math.max(-85,Math.min(85,rx));
+    }
+    draw();requestAnimationFrame(loop);
+  }
+  stage.addEventListener("pointerdown",function(e){drag=true;lx=e.clientX;ly=e.clientY;lastT=Date.now();cube.classList.add("dragging");stage.setPointerCapture(e.pointerId);vx=vy=0});
+  stage.addEventListener("pointermove",function(e){if(!drag)return;var dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;ry+=dx*0.45;rx-=dy*0.45;rx=Math.max(-85,Math.min(85,rx));vy=dx*0.12;vx=-dy*0.12});
+  function up(){drag=false;cube.classList.remove("dragging")}
+  stage.addEventListener("pointerup",up);stage.addEventListener("pointercancel",up);
+  stage.addEventListener("pointerenter",function(){idle=false});
+  stage.addEventListener("pointerleave",function(){idle=true});
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
